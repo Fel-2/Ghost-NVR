@@ -1,0 +1,17 @@
+# Rust / Cargo
+/target
+Cargo.lock
+
+# Project specific
+/recordings
+/config.toml
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
