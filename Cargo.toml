@@ -1,8 +1,9 @@
 [package]
 name = "ghost-nvr"
 version = "0.1.0"
-edition = "2021"
+edition = "2026"
 description = "Lightweight motion-activated NVR using dual-stream architecture"
+license = "GPL-3.0-or-later"
 
 [dependencies]
 tokio = { version = "1", features = ["full", "sync", "signal"] }
